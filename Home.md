@@ -14,3 +14,7 @@ IMPORTANT as electronic TXV valves already perform this function in the compress
 
 Test rig with NodeMCU V1.0 (ignore the other unconnected chip, it is for another project), a level converter project board, and an 8-pin connection header :
 ![](https://user-images.githubusercontent.com/25204173/51088164-788bbd80-172a-11e9-9202-82319f1a1cdc.JPG)
+
+Final device after testing:
+![31EC0581-7CD4-447D-AD46-97C4E6919211](https://user-images.githubusercontent.com/25204173/60711390-d67fad80-9ee2-11e9-9bcf-66bbce71e6b8.jpeg)
+![74EC6DDD-B5FB-4ED1-8D96-844A9F6C5BE6](https://user-images.githubusercontent.com/25204173/60711391-d67fad80-9ee2-11e9-984e-2b4ea346b3e5.jpeg)
